@@ -96,59 +96,13 @@ Funciona en conjunto con LangChain, pero también puede operar de manera indepen
 
 Acelera el proceso de desarrollo y despliegue de aplicaciones LLM permitiendo pruebas y correcciones en tiempo real.
 
+### LangServe
 
+Facilita el despliegue y mantenimiento de aplicaciones utilizando LangChain, convirtiendo aplicaciones de modelos de lenguaje en servidores API de manera rápida y eficiente.
 
+Construido con FastAPI, LangServe proporciona una API, documentación automática y un espacio de pruebas para tus aplicaciones LangChain.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Limitaciones de los LLM
-
-- Conocimiento desactualizado
-- Incapacidad de realizar acciones interactivas
-- Falta de contexto
-- Alucinaciones
-- Sesgo y discriminación
-- Falta de transparencia
-
-## Cómo mitigamos estas limitaciones?
-
-### Retreival Augmentation (Aumento por recuperación)
-
-Esta técnica accede a bases de conocimientos externas para complementar los datos de entrenamiento desactualizados de un LLM, o bien datos privados, proporcionando contexto externo y reduciendo el riesgo a alucinaciones.
-
-### Chaining (Encadenamiento)
-
-Esta técnica integra acciones como búsquedas y cálculos dentro del flujo de trabajo del LLM para permitir respuestas más dinámicas y basadas en datos reales.
-
-### Prompt Engineering (Ingeniería de Prompts)
-
-Involucra la creación cuidadosa de prompts, proporcionando contexto crítico que guía a respuestas apropiadas y relevantes.
-
-### Monitoreo, filtrado y revisiones
-
-Incluye la supervisión continua y efectiva fd elos problemas emergentes relacionados con los inputs y outputs de la aplicación para detectar y corregir problemas.
-
-- **Filtros:** listas de bloqueos, clasificadores de sensibilidad y filtros de palabras prohibidas, para identificar automáticamente problemas.
-- **Revisiones humanas:** proporcionan perspectivas sobre el comportamiento del modelo y la calidad de las respuestas.
-
-### Memoria
-
-Retiene el contexto de la conversación al persistir los datos y el contexto de la interacción a lo largo del tiempo, lo que mejora la coherencia y relevancia de las interacciones sucesivas.
-
-### Fine-tuning (Ajuste fino)
+Por defecto, todas las entradas y salidas del servidor se registran automáticamente en LangSmith.
 
 Entrenamiento y ajuste del LLM con datos más apropiados para el dominio y principios de la aplicación, adaptando el comportamiento del modelo para su propósito específico.
 
